@@ -22636,7 +22636,7 @@
 				)
 			)
 		)
-		(property "Value" "VDC"
+		(property "Value" "VCC"
 			(at 194.31 130.556 0)
 			(show_name no)
 			(do_not_autoplace no)
