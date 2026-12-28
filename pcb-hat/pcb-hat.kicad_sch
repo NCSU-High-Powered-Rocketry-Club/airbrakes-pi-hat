@@ -12963,7 +12963,7 @@
 				)
 			)
 		)
-		(property "Footprint" "pcb_hat:XT60"
+		(property "Footprint" "pcb_hat:CONN_2125280000_02_MOL"
 			(at 22.86 33.02 0)
 			(hide yes)
 			(show_name no)
