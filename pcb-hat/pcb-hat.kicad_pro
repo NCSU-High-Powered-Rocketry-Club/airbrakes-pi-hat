@@ -567,8 +567,12 @@
     }
   },
   "libraries": {
-    "pinned_footprint_libs": [],
-    "pinned_symbol_libs": []
+    "pinned_footprint_libs": [
+      "pcb_hat"
+    ],
+    "pinned_symbol_libs": [
+      "PiHatComponents"
+    ]
   },
   "meta": {
     "filename": "pcb-hat.kicad_pro",
@@ -925,7 +929,7 @@
         "uuid": "a3c2d30d-0751-4de7-a899-3d89ad40795d"
       }
     ],
-    "used_designators": "#PWR58-66,C14,D11,H1-4,J1-4,M1-3,NT1,Q7,R26-28,U10",
+    "used_designators": "#PWR58-66,C14,D11,H1-4,J1-6,M1-3,NT1,Q7,R26-28,U10",
     "variants": []
   },
   "sheets": [
