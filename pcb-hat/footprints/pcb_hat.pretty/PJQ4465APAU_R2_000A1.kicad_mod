@@ -1,14 +1,14 @@
 (footprint "PJQ4465APAU_R2_000A1"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(descr "Power PMOS")
 	(tags "MOSFET (P-Channel)")
 	(property "Reference" "Q**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "18577c3c-1155-4ed4-9fdb-8c57fb8c0f01")
+		(uuid "192af70b-0dba-4d79-8e76-072577f888c3")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20,7 +20,7 @@
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "fdff44d8-c103-4415-9a22-e5964e5876df")
+		(uuid "e2633b3f-dac7-4cd5-ad87-7f95d928edd8")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -32,7 +32,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c90004fe-32ef-4d3c-a8d1-b79cdf8091e6")
+		(uuid "fe686035-395f-44e3-a2de-b68541924f1f")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -44,7 +44,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "99165c17-1738-47ce-8e66-d4748f807fcf")
+		(uuid "f8509f62-39ac-4139-8d90-da4b7886b374")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -53,6 +53,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -2.5 -0.975)
 		(end -2.5 -0.975)
@@ -61,7 +62,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "3dd4f4a2-5e1b-45db-8006-4020a54d2b4a")
+		(uuid "01bdd42b-97b5-4a44-b0cc-6000cb1f379f")
 	)
 	(fp_line
 		(start -2.5 -0.975)
@@ -71,7 +72,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "b33f6b79-365a-4cc2-b05d-7c0a2ada3865")
+		(uuid "a7f04565-659b-41ec-bf28-82a3a8303220")
 	)
 	(fp_line
 		(start -2.4 -0.975)
@@ -81,7 +82,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "302dbc7a-5852-4067-98f9-46a9b4b7bc33")
+		(uuid "33559eef-8f38-4b14-8c65-28571a93ce67")
 	)
 	(fp_arc
 		(start -2.5 -0.975)
@@ -92,7 +93,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "79ed97f1-30c6-4187-a1a7-4f33bb1802b4")
+		(uuid "824409cd-cd6b-4975-af5c-c85114f44d72")
 	)
 	(fp_arc
 		(start -2.4 -0.975)
@@ -103,7 +104,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "88840b51-a211-42e4-b652-57f005a53e71")
+		(uuid "4766f5f9-be4e-4618-a61a-816ab2a88a39")
 	)
 	(fp_arc
 		(start -2.4 -0.975)
@@ -114,7 +115,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "ea1478ac-87ad-4ae4-a13e-6c8f739d7860")
+		(uuid "ce364eac-fceb-4bc4-9f95-c67d8da42236")
 	)
 	(fp_line
 		(start -2 -2)
@@ -124,7 +125,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "4543cb1c-6513-467f-8bb9-88a38bfdb48e")
+		(uuid "16882976-3f3b-414f-bfdd-0bde3dba045e")
 	)
 	(fp_line
 		(start -2 2)
@@ -134,7 +135,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "0197d106-98a0-4a8b-b5fc-71070dcb407c")
+		(uuid "570438e8-023f-4c3f-9699-70f61b66708a")
 	)
 	(fp_line
 		(start 2 -2)
@@ -144,7 +145,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "b7583363-0b7c-42b0-85cd-d4a56fa30135")
+		(uuid "744b265c-49c4-40c6-b166-46521557ffec")
 	)
 	(fp_line
 		(start 2 2)
@@ -154,7 +155,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "8e6d5a08-c9fa-465c-89df-7394f6675e80")
+		(uuid "29bc3636-c685-488f-ab4f-3d2fff700d52")
 	)
 	(fp_line
 		(start -1.55 -1.55)
@@ -164,7 +165,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "2d442e8e-f44d-4863-af48-aa3c2d33e75a")
+		(uuid "630e048a-2b40-4025-b16d-a2ce69156ded")
 	)
 	(fp_line
 		(start -1.55 1.55)
@@ -174,7 +175,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "744926a4-b2be-4804-944c-022c0f843650")
+		(uuid "a561c027-1528-4625-a019-f00313816b7d")
 	)
 	(fp_line
 		(start 1.55 -1.55)
@@ -184,7 +185,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "ee7cdbd1-ae4c-4006-9008-825aa47f625c")
+		(uuid "7d849b27-1e47-4a34-80ca-0170d6c271de")
 	)
 	(fp_line
 		(start 1.55 1.55)
@@ -194,12 +195,12 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "5d7762d1-aa05-4ccc-aa34-e2357e412848")
+		(uuid "632f83b6-b281-4115-a3b3-ad23022ff0c5")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "95b5fb60-ad79-44ad-b755-8dec9ac29615")
+		(uuid "398fd01d-2822-437c-8959-8b1b5a3f0adb")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -211,55 +212,64 @@
 		(at -1.475 -0.975 90)
 		(size 0.4 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "e954866d-3408-480f-86a7-13e631df699e")
+		(zone_connect 2)
+		(uuid "f093a0dd-b80d-4b51-904d-890a1e2a9163")
 	)
 	(pad "2" smd rect
 		(at -1.475 -0.325 90)
 		(size 0.4 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "475acd45-31a1-452b-9d7e-24e21726b130")
+		(zone_connect 2)
+		(uuid "4fdec7d6-13c8-4264-be5a-da79880b0582")
 	)
 	(pad "3" smd rect
 		(at -1.475 0.325 90)
 		(size 0.4 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "a322ece8-6002-4554-bc4f-91d8695faa0f")
+		(zone_connect 2)
+		(uuid "fd7d2162-22bf-4894-aff1-b092af959f11")
 	)
 	(pad "4" smd rect
 		(at -1.475 0.975 90)
 		(size 0.4 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "fb0ffd7e-b7db-4b50-8b38-2b20a94f2b71")
+		(zone_connect 2)
+		(uuid "5cea489c-d3a6-43e6-a6f4-eb853eb96501")
 	)
 	(pad "5" smd rect
 		(at 1.65 0.975)
 		(size 0.25 0.4)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "e7e5b80b-9fa6-421b-89ff-ead523525dc3")
+		(zone_connect 2)
+		(uuid "3032d463-5da9-41a9-afc7-27f68440c172")
 	)
 	(pad "6" smd rect
 		(at 1.65 0.325)
 		(size 0.25 0.4)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "c9870bf3-b36c-45dc-8fce-bd22132115ec")
+		(zone_connect 2)
+		(uuid "a28a7ad0-3439-4902-bbb6-7ec797d562c7")
 	)
 	(pad "7" smd rect
 		(at 1.65 -0.325)
 		(size 0.25 0.4)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "f1c5c89c-b654-4d5f-b7b8-9952edc7c515")
+		(zone_connect 2)
+		(uuid "0e2de613-2739-487c-8dc7-16d07d3f54fd")
 	)
 	(pad "8" smd rect
 		(at 1.65 -0.975)
 		(size 0.25 0.4)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "4c075e33-545f-4945-a9df-02487a158230")
+		(zone_connect 2)
+		(uuid "86d0b8f2-6d27-4146-bb2f-46676dd4ee6a")
 	)
 	(pad "9" smd rect
 		(at 0.475 0)
 		(size 2.1 2.8)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "6c82c570-75dd-46cb-824e-ebacc1d67a1a")
+		(zone_connect 2)
+		(uuid "4d6d09a7-789b-4754-adc1-02b918399a32")
 	)
 	(embedded_fonts no)
 	(model "${KIPRJMOD}/3dmodels/PJQ4437EP-AU.stp"
