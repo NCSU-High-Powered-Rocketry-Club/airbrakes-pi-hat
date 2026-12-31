@@ -15783,7 +15783,7 @@
 				)
 			)
 		)
-		(property "Value" "TLV840MADL13DBVR"
+		(property "Value" "TPS3840DL46DBVR"
 			(at 165.1 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15805,7 +15805,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/gpn/tlv840"
+		(property "Datasheet" "https://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=https%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2Ftps3840"
 			(at 148.59 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -18261,7 +18261,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "AP22814BW5-7"
+		(property "Value" "AP22814AW5-7"
 			(at 178.562 121.158 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18284,7 +18284,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://componentsearchengine.com/Datasheets/2/AP22814BW5-7.pdf"
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP22804_14.pdf"
 			(at 377.8 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -18331,7 +18331,7 @@
 				(justify left top)
 			)
 		)
-		(property "Manufacturer_Part_Number" "AP22814BW5-7"
+		(property "Manufacturer_Part_Number" "AP22814AW5-7"
 			(at 777.8 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -18343,7 +18343,7 @@
 				(justify left top)
 			)
 		)
-		(property "Mouser Part Number" "621-AP22814BW5-7"
+		(property "Mouser Part Number" "621-AP22814AW5-7"
 			(at 877.8 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -18355,7 +18355,7 @@
 				(justify left top)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/AP22814BW5-7?qs=lqAf%2FiVYw9gFAqm%252B3YvdqA%3D%3D"
+		(property "Mouser Price/Stock" "https://www.digikey.com/en/products/detail/diodes-incorporated/AP22814AW5-7/6602445"
 			(at 977.8 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -18367,7 +18367,7 @@
 				(justify left top)
 			)
 		)
-		(property "Arrow Part Number" "AP22814BW5-7"
+		(property "Arrow Part Number" "AP22814AW5-7"
 			(at 1077.8 120.65 0)
 			(hide yes)
 			(show_name no)
