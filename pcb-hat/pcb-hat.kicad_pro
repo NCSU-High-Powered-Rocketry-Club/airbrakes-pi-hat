@@ -63,7 +63,7 @@
           "min_clearance": 0.15,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
-          "pad_connection": 2,
+          "pad_connection": 1,
           "remove_islands": 1,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
@@ -157,11 +157,11 @@
         "min_resolved_spokes": 2,
         "min_silk_clearance": 0.153,
         "min_text_height": 1.0,
-        "min_text_thickness": 0.15,
+        "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.1016,
-        "min_via_annular_width": 0.1016,
-        "min_via_diameter": 0.5,
+        "min_track_width": 0.1,
+        "min_via_annular_width": 0.0,
+        "min_via_diameter": 0.4,
         "solder_mask_to_copper_clearance": 0.005,
         "use_height_for_length_calcs": true
       },
@@ -220,9 +220,7 @@
         0.3,
         0.35,
         0.4,
-        1.3,
-        1.4,
-        2.0
+        1.3
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -256,16 +254,16 @@
           "drill": 0.0
         },
         {
-          "diameter": 0.7,
+          "diameter": 0.6,
           "drill": 0.4
         },
         {
-          "diameter": 1.3,
+          "diameter": 1.2,
           "drill": 1.0
         },
         {
           "diameter": 2.0,
-          "drill": 1.7
+          "drill": 1.8
         }
       ],
       "zones_allow_external_fillets": false
@@ -930,7 +928,7 @@
         "uuid": "a3c2d30d-0751-4de7-a899-3d89ad40795d"
       }
     ],
-    "used_designators": "#PWR58-79,C14-18,D11,H1-4,J1-6,M1-3,NT1,Q7-8,R26-29,U2,U7,U10",
+    "used_designators": "#PWR58-78,C14-19,D11,H1-4,IC1,J1,M1-3,NT1,Q7,R26-29,U2,U7,U10-12",
     "variants": []
   },
   "sheets": [
