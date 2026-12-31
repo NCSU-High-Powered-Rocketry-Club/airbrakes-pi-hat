@@ -1478,7 +1478,7 @@
 					(type background)
 				)
 			)
-			(pin passive line
+			(pin power_out line
 				(at 0 0 0)
 				(length 5.08)
 				(name "OUT"
